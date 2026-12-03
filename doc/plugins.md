@@ -142,6 +142,8 @@ The list of plugins:
   — minify whitespace between elements
 * [`rehype-normalize-attribute-value-case`](https://github.com/rehypejs/rehype-minify/tree/main/packages/rehype-normalize-attribute-value-case)
   — normalize casing of attribute values
+* [`@bunny.net/rehype-optimizer`](https://github.com/jamie-at-bunny/optimizer-adapters/tree/main/packages/rehype-optimizer)
+  — resize images at the edge with Bunny Optimizer
 * [`rehype-partials`](https://github.com/mrzmmr/rehype-partials)
   — partials support for rehype
 * [`rehype-picture`](https://github.com/rehypejs/rehype-picture)
